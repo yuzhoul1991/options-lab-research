@@ -1,10 +1,10 @@
 # Options Lab project backlog
 
-**December 19, 2026** · Public research roadmap
+**December 19, 2026** · Private research roadmap
 
 [Research results](README.md) · [Moderna](moderna.md) · [Biotech](biotech.md)
 
-This edition groups related project tasks by the question they address. It covers public research, simulation and evaluation. Operational settings and private data are excluded.
+This edition groups related project tasks by the question they address. It covers research based on public sources, simulation and evaluation. Operational settings and private data are excluded.
 
 ## Company research
 

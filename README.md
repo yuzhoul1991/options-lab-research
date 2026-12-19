@@ -1,6 +1,6 @@
 # Options Lab research results
 
-**December 19, 2026** · Public research edition
+**December 19, 2026** · Private research edition
 
 | Report | Question |
 | --- | --- |
