@@ -1,6 +1,6 @@
 # Options Lab project backlog
 
-**December 19, 2026** · Private research roadmap
+**December 19, 2026** · Research roadmap
 
 [Research results](README.md) · [Moderna](moderna.md) · [Biotech](biotech.md)
 
